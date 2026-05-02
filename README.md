@@ -98,7 +98,7 @@ Password: 12345678
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/MAHIR-DEVES/DeltA-Digivast-Frontend
+git clone https://github.com/Dev-Maidul/Delta-Devivast-frontend
 cd DeltA-Digivast-Frontend
 
 2️⃣ Install dependencies
